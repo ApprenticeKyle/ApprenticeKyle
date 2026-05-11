@@ -1,16 +1,37 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**ApprenticeKyle/ApprenticeKyle** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Hi, I'm Kyle 👋
 
-Here are some ideas to get you started:
+Full-stack developer building **real-time sync infrastructure** for e-commerce with Go & Redis Streams.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+</div>
+
+---
+
+### ⚡ Featured Project
+
+<a href="https://github.com/ApprenticeKyle/syncmesh-public">
+  <img src="https://github.com/ApprenticeKyle/syncmesh-public/raw/main/assets/screenshots/1.png" width="100%" style="border-radius:8px; border:1px solid #30363d" />
+</a>
+
+## [SyncMesh](https://github.com/ApprenticeKyle/syncmesh-public) — Real-Time Inventory Sync for Shopify
+
+**Stop overselling.** When a sale happens in one Shopify store, SyncMesh propagates inventory to all connected stores in **milliseconds**, not minutes.
+
+| | Traditional Sync | **SyncMesh** |
+|---|---|---|
+| Speed | 5–15 minutes | **Sub-second** |
+| Oversell risk | Inevitable | **Prevented** |
+| Multi-store | Often broken | **First-class** |
+
+`Go` `React 18` `TypeScript` `Redis Streams` `PostgreSQL` `Shopify Polaris` `GCP Cloud Run`
+
+**[⭐ Star](https://github.com/ApprenticeKyle/syncmesh-public) · [🎮 Interactive Demo](https://apprenticekyle.github.io/syncmesh-public/demo/index.html) · [🧪 Join Beta](https://github.com/ApprenticeKyle/syncmesh-public/issues/new?template=beta-application.yml)**
+
+---
+
+<div align="center">
+
+📧 [kyle@r2remote.dev](mailto:kyle@r2remote.dev)
+
+</div>
